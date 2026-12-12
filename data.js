@@ -1854,5 +1854,5 @@ window.SITE = {
    "name": "Physical Property Measurement System"
   }
  ],
- "bibtex": "@misc{li2026scigenesis,\n  title  = {SciGenesis: Building Executable Scientific Worlds for Embodied Intelligence},\n  author = {Li, Rui and Hu, Zixuan and Cai, Fucheng and Li, Chenxi and Zhao, Zhangrui and Pan, Minting and\n            Bai, Lei and Zhang, Weinan and Duan, Lingyu and Zuo, Wangmeng and Zhou, Dongzhan},\n  year   = {2026}\n}"
+ "bibtex": "@misc{li2026scigenesis,\n  title  = {{SciGenesis}: Building Executable Scientific Worlds for Embodied Intelligence},\n  author = {Li, Rui and Hu, Zixuan and Cai, Fucheng and Li, Chenxi and Zhao, Zhangrui and Pan, Minting and\n            Bai, Lei and Zhang, Weinan and Duan, Lingyu and Zuo, Wangmeng and Zhou, Dongzhan},\n  year   = {2026},\n  eprint = {2611.36784},\n  archivePrefix = {arXiv},\n  primaryClass = {cs.RO},\n  url = {https://arxiv.org/abs/2611.36784}\n}"
 };
